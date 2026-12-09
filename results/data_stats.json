@@ -1,0 +1,82 @@
+{
+ "UNSW": {
+  "file": "NF-UNSW-NB15-v2.csv",
+  "flows": 2390275,
+  "attack_share": 0.039766554057587514,
+  "kept_benign": 37092,
+  "kept_attack": 41368,
+  "duplicates_removed": 196370,
+  "class_counts": {
+   "Benign": 2295222,
+   "Fuzzers": 22310,
+   "Exploits": 31551,
+   "Reconnaissance": 12779,
+   "Generic": 16560,
+   "DoS": 5794,
+   "Shellcode": 1427,
+   "Backdoor": 2169,
+   "Worms": 164,
+   "Analysis": 2299
+  }
+ },
+ "ToN": {
+  "file": "NF-ToN-IoT-v2.csv",
+  "flows": 16940496,
+  "attack_share": 0.6399474371942828,
+  "kept_benign": 24479,
+  "kept_attack": 371206,
+  "duplicates_removed": 892395,
+  "class_counts": {
+   "Benign": 6099469,
+   "scanning": 3781419,
+   "password": 1153323,
+   "injection": 684465,
+   "dos": 712609,
+   "xss": 2455020,
+   "mitm": 7723,
+   "ddos": 2026234,
+   "ransomware": 3425,
+   "backdoor": 16809
+  }
+ },
+ "BoT": {
+  "file": "NF-BoT-IoT-v2.csv",
+  "flows": 37763497,
+  "attack_share": 0.9964241394275536,
+  "kept_benign": 20902,
+  "kept_attack": 25948,
+  "duplicates_removed": 630360,
+  "class_counts": {
+   "DDoS": 18331847,
+   "DoS": 16673183,
+   "Reconnaissance": 2620999,
+   "Benign": 135037,
+   "Theft": 2431
+  }
+ },
+ "CIC": {
+  "file": "NF-CSE-CIC-IDS2018-v2.csv",
+  "flows": 18893708,
+  "attack_share": 0.11951814858152777,
+  "kept_benign": 117650,
+  "kept_attack": 306591,
+  "duplicates_removed": 733358,
+  "class_counts": {
+   "Benign": 16635567,
+   "DDOS attack-HOIC": 1080858,
+   "DoS attacks-Hulk": 432648,
+   "DDoS attacks-LOIC-HTTP": 307300,
+   "Bot": 143097,
+   "Infilteration": 116361,
+   "SSH-Bruteforce": 94979,
+   "DoS attacks-GoldenEye": 27723,
+   "FTP-BruteForce": 25933,
+   "DoS attacks-SlowHTTPTest": 14116,
+   "DoS attacks-Slowloris": 9512,
+   "Brute Force -Web": 2143,
+   "DDOS attack-LOIC-UDP": 2112,
+   "Brute Force -XSS": 927,
+   "SQL Injection": 432
+  }
+ }
+}
